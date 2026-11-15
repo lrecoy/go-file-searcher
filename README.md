@@ -1,22 +1,70 @@
 # Go File Searcher
 
-## Project Description
-Go File Searcher is a command-line application written in Go. The goal is to make it easier to find files on a computer by searching through directories and their subdirectories.
+A simple command-line application written in Go that searches for files within a selected directory and its subdirectories.
 
-## Current Progress
-- Set up the Go development environment in VS Code.
-- Created the initial Go project and module.
-- Implemented recursive directory traversal.
-- Displayed file paths found within a selected directory.
+## Features
+
+- Recursively searches directories and subdirectories.
+- Searches for partial filename matches.
+- Supports case-insensitive filename searching.
+- Filters files by extension.
+- Allows filename and extension filters to be combined.
+- Checks for invalid directories.
+- Displays a message when no matching files are found.
+- Reports errors encountered during directory searching.
+
+## Requirements
+
+- Go installed on your computer.
+- A terminal such as PowerShell or Command Prompt.
 
 ## How to Run
-Make sure Go is installed. Open a terminal in the project directory and run:
 
-go run main.go .
+Open a terminal in the project directory and use:
 
-Replace "." with the path of the directory you want to search.
 
-## Planned Improvements
-- Search by filename or file extension.
-- Test the program with different directories.
-- Improve error handling and search results.
+go run main.go <directory> <search term> [extension]
+
+
+The directory and search term are required. The extension is optional.
+
+## Examples
+
+Search for files containing "notes":
+
+
+go run main.go test-files notes
+
+
+Search for all `.txt` files:
+
+
+go run main.go test-files "" .txt
+
+
+Search for files containing "report" with the `.txt` extension:
+
+
+go run main.go test-files report .txt
+
+
+Search for all `.go` files:
+
+
+go run main.go test-files "" .go
+
+
+## Sample Test Directory
+
+
+test-files/
+    example.go
+    notes.txt
+    report.txt
+    subfolder/
+        notes2.txt
+
+
+## Project Repository
+
+https://github.com/lrecoy/go-file-searcher
