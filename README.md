@@ -57,8 +57,3 @@ test-files/
     report.txt
     subfolder/
         notes2.txt
-
-
-## Project Repository
-
-https://github.com/lrecoy/go-file-searcher
