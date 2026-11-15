@@ -6,17 +6,11 @@ A simple command-line application written in Go that searches for files within a
 
 - Recursively searches directories and subdirectories.
 - Searches for partial filename matches.
-- Supports case-insensitive filename searching.
 - Filters files by extension.
 - Allows filename and extension filters to be combined.
 - Checks for invalid directories.
 - Displays a message when no matching files are found.
 - Reports errors encountered during directory searching.
-
-## Requirements
-
-- Go installed on your computer.
-- A terminal such as PowerShell or Command Prompt.
 
 ## How to Run
 
