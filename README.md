@@ -1,6 +1,20 @@
+
 # Go File Searcher
 
 A simple command-line application written in Go that searches for files within a selected directory and its subdirectories.
+
+## Project Information
+
+- **Author:** Logan Recoy
+- **Course:** CSC 461 – Programming Languages
+- **Project Track:** Track 1 – Learn a New Programming Language and Build an Application
+- **Programming Language:** Go
+
+## Requirements
+
+- Go must be installed on your computer.
+- A terminal or command prompt is needed to run the application.
+- No external packages are required. The application uses Go's standard library.
 
 ## Features
 
@@ -15,9 +29,12 @@ A simple command-line application written in Go that searches for files within a
 - Displays a message when no matching files are found.
 - Reports errors encountered during directory searching.
 
-## How to Run
+## Setup and How to Run
 
-Open a terminal in the project directory and use:
+1. Make sure Go is installed on your computer.
+2. Download or clone the project from the GitHub repository.
+3. Open a terminal in the project directory.
+4. Run the application using:
 
 ```bash
 go run main.go <directory> <search term> [extension] [minimum size]
@@ -75,3 +92,15 @@ test-files/
     subfolder/
         notes2.txt
 ```
+
+## GitHub Repository
+
+The source code and project files are available at:
+
+https://github.com/lrecoy/go-file-searcher
+
+## Author
+
+Logan Recoy  
+CSC 461 – Programming Languages  
+Track 1 – Learn a New Programming Language and Build an Application
